@@ -10,11 +10,11 @@ Open the Voxel3D STL Viewer in your browser. Click Open STL File or drag your .s
 
 Enter the printer’s usable X, Y and Z build dimensions. With 220 × 220 × 250 mm, the wrench exceeds X by 10 mm (230 − 220). The viewer flags the X axis.
 
-![The 230 × 80 × 35 mm wrench exceeds a 220 mm X limit.](images/bed220.jpg)
+![The 230 × 80 × 35 mm wrench exceeds a 220 mm X limit.](images/bed220-en.jpg)
 
 Change only X to 240 mm, keeping Y at 220 and Z at 250. The same model now fits in its current orientation according to the viewer. The geometry and scale have not changed.
 
-![The same wrench fits geometrically when X is increased to 240 mm.](images/bed240.jpg)
+![The same wrench fits geometrically when X is increased to 240 mm.](images/bed240-en.jpg)
 
 ## What if your printer is only 220 mm wide?
 
